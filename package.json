@@ -1,0 +1,16 @@
+{
+  "name": "femdomworld-economy-bot",
+  "version": "1.0.0",
+  "description": "FemdomWorld Server Economy and Management Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^17.4.2",
+    "express": "^4.21.0",
+    "install": "^0.13.0",
+    "npm": "^12.0.2"
+  }
+}
